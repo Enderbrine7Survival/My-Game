@@ -7,6 +7,8 @@ Class Enemy and Player hold information on entities in the game. (work in progre
 `searchCondition()` function is used for checking conditions (if selected gear matches the gear slot and if player has enough points).
 `gearSelection()` combines 3 functions above into 1. (i is an index passed to the functions from this one used for gear indexing).
 
+Compiled using -std=c++11
+
 CURRENT STATUS :
 IN PROGRESS
 
